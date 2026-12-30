@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'edit_screen.dart';
+import 'progress_card.dart';
 import 'styles.dart';
 import 'task.dart';
 import 'task_row.dart';
@@ -124,6 +125,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                   ],
                 ),
+                ProgressCard(tasks: store.visibleTasks),
                 if (store.visibleTasks.isEmpty)
                   const Padding(
                     padding: EdgeInsets.all(Gap.medium),
